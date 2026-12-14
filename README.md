@@ -1,5 +1,8 @@
 # Cloud cover forecast verification over the Mediterranean: ECMWF AIFS vs IFS against MTG FCI observations
 
+> **Research prototype, not for operational or commercial use.**
+> EUMETSAT data are not included and are not redistributed; users must obtain their own EUMETSAT licence.
+
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.24573052.svg)](https://doi.org/10.5281/zenodo.24573052)
 
 This project compares the **total cloud cover** forecast by ECMWF's data-driven model
@@ -134,3 +137,19 @@ computer scientist (PhD in Computer Science). ORCID: [0000-0001-7393-7249](https
 This is a personal project, developed independently with publicly available data;
 it is not an official INAF product. 
 Code released under the MIT License.
+
+## Data and licence
+
+The code is released under the MIT License.
+
+- **ECMWF Open Data** (IFS and AIFS Single total cloud cover) are used under CC BY 4.0. They are downloaded at runtime and are not included in this repository.
+- **EUMETSAT MTG FCI Level 2 Cloud Mask** (EO:EUM:DAT:0678) is not included and not redistributed. Users must obtain their own EUMETSAT licence and download it with `eumdac`.
+
+Contains modified EUMETSAT MTG FCI data (2026).
+Contains modified ECMWF Open Data (CC BY 4.0).
+
+
+
+
+
+
