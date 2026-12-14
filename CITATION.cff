@@ -2,8 +2,8 @@ cff-version: 1.2.0
 message: "If you use this software, please cite it as below."
 type: software
 title: "cloud-forecast-verification-med: verification of ECMWF AIFS and IFS cloud cover forecasts against MTG FCI observations"
-version: 1.0.0
-date-released: 2026-11-27
+version: 1.0.1
+date-released: 2026-12-15
 authors:
   - family-names: Spina
     given-names: Roberto
